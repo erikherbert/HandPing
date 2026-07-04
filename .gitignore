@@ -1,0 +1,28 @@
+# Betriebssysteme
+.DS_Store
+Thumbs.db
+
+# Editoren und lokale Arbeitsumgebungen
+.idea/
+.vscode/
+*.code-workspace
+
+# Lokale Konfigurationen und Geheimnisse
+.env
+.env.*
+*.pem
+*.key
+*.crt
+
+# Abhängigkeiten und Build-Ausgaben
+node_modules/
+vendor/
+dist/
+build/
+coverage/
+
+# Logs und temporäre Dateien
+*.log
+*.tmp
+*.swp
+

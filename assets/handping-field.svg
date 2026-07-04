@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">HandPing-Spielfeld</title>
+  <desc id="desc">Tischtennisplatte von oben mit Netz, zwei Händen und einem Ball mit Bewegungsrichtung.</desc>
+  <rect width="1200" height="700" fill="#f7faf7"/>
+  <g transform="translate(120 70)">
+    <rect x="0" y="0" width="960" height="560" rx="18" fill="#1f7a61"/>
+    <rect x="18" y="18" width="924" height="524" rx="8" fill="none" stroke="#eef7f1" stroke-width="8"/>
+    <line x1="480" y1="18" x2="480" y2="542" stroke="#eef7f1" stroke-width="5" stroke-dasharray="18 16"/>
+    <rect x="458" y="-10" width="44" height="580" rx="8" fill="#263238"/>
+    <line x1="480" y1="-4" x2="480" y2="564" stroke="#ffffff" stroke-width="3" stroke-dasharray="10 12" opacity="0.8"/>
+
+    <g transform="translate(145 205) rotate(-14)">
+      <path d="M74 136c-35-4-61-28-66-62-2-14 7-25 21-26 8-1 15 3 19 9l2-35c1-12 10-20 22-19 9 1 16 8 18 17l4 37 8-49c2-12 12-19 24-16 10 2 16 11 15 21l-3 51 14-36c4-11 16-16 27-11 10 5 14 16 10 26l-22 55c-14 34-50 42-93 38z" fill="#f3b47b"/>
+      <path d="M31 52c13 22 35 38 64 47 25 8 49 8 70 0" fill="none" stroke="#a85f37" stroke-width="7" stroke-linecap="round" opacity="0.55"/>
+    </g>
+
+    <g transform="translate(770 215) rotate(16)">
+      <path d="M116 136c35-4 61-28 66-62 2-14-7-25-21-26-8-1-15 3-19 9l-2-35c-1-12-10-20-22-19-9 1-16 8-18 17l-4 37-8-49c-2-12-12-19-24-16-10 2-16 11-15 21l3 51-14-36c-4-11-16-16-27-11-10 5-14 16-10 26l22 55c14 34 50 42 93 38z" fill="#f3b47b"/>
+      <path d="M159 52c-13 22-35 38-64 47-25 8-49 8-70 0" fill="none" stroke="#a85f37" stroke-width="7" stroke-linecap="round" opacity="0.55"/>
+    </g>
+
+    <circle cx="380" cy="280" r="34" fill="#ffcf33" stroke="#151515" stroke-width="5"/>
+    <path d="M423 280c88-8 139-8 217 0" fill="none" stroke="#ffcf33" stroke-width="12" stroke-linecap="round"/>
+    <path d="M626 248l55 32-55 32c13-21 13-43 0-64z" fill="#ffcf33"/>
+    <path d="M423 280c88-8 139-8 217 0" fill="none" stroke="#151515" stroke-width="4" stroke-linecap="round" opacity="0.65"/>
+
+    <text x="480" y="625" text-anchor="middle" font-family="Arial, sans-serif" font-size="44" font-weight="700" fill="#1b1f24">HandPing</text>
+    <text x="480" y="666" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#46545c">Tischtennis mit den Händen statt Schlägern</text>
+  </g>
+</svg>
+
